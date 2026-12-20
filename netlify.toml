@@ -1,0 +1,9 @@
+[build]
+  command = "mkdir -p public && echo 'Монитор ЭИОС' > public/index.html"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions."check-tests"]
+  schedule = "*/15 * * * *"
